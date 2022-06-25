@@ -6,5 +6,5 @@ The id of the mob-type must then be used in the config.yml to define a task.
 As seen here: mob-type: 0
 
 The new default configuration files can be found here.<br>
-mob-types.yml: https://pastebin.com/DDJDN6wD<br>
-config.yml: https://pastebin.com/Ysztfna1
+mob-types.yml: https://pastebin.com/B4QwiSMp
+<br>config.yml: https://pastebin.com/Ysztfna1
